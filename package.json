@@ -5384,7 +5384,7 @@
     "acorn": "5.7.3",
     "decode-uri-component": "0.2.0",
     "acorn": "7.1.0",
-    "axios": "0.19.0",
+    "axios": "0.30.2",
     "minimatch": "2.0.10",
     "minimist": "0.0.10",
     "socket.io-parser": "3.2.0",
