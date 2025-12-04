@@ -5614,7 +5614,7 @@
     "debug": "2.6.9",
     "cypress": "9.7.0",
     "ecstatic": "3.3.2",
-    "jws": "0.2.6",
+    "jws": "3.2.3",
     "domutils": "1.1.6",
     "@xmldom/xmldom": "0.8.10",
     "express-jwt": "0.1.3",
