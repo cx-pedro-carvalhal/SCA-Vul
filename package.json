@@ -5912,7 +5912,7 @@
     "decode-uri-component": "0.2.2",
     "qs": "6.3.2",
     "node-forge": "0.10.0",
-    "js-yaml": "3.5.5",
+    "js-yaml": "4.1.1",
     "xmlhttprequest-ssl": "1.5.5",
     "jsonpointer": "4.0.0",
     "ansi-regex": "4.1.0",
