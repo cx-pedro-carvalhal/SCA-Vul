@@ -5919,7 +5919,7 @@
     "lodash": "4.17.11",
     "word-wrap": "1.2.3",
     "minimist": "0.0.10",
-    "elliptic": "6.4.1",
+    "elliptic": "6.6.1",
     "glob-parent": "3.1.0",
     "tough-cookie": "2.3.4",
     "lodash.template": "4.5.0",
