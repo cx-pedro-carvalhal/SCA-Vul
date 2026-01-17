@@ -5625,7 +5625,7 @@
     "com.fasterxml.jackson.core:jackson-databind": "2.13.2.1",
     "org.springframework.boot:spring-boot-autoconfigure": "2.6.7",
     "org.springframework:spring-webmvc": "5.3.19",
-    "electron": "20.0.2",
+    "electron": "35.7.5",
     "io.quarkus:quarkus-vertx-http": "2.2.3.Final",
     "org.apache.cxf:cxf-core": "3.4.3",
     "com.fasterxml.jackson.core:jackson-databind": "2.12.3",
