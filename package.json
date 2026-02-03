@@ -5807,7 +5807,7 @@
     "ejs": "2.5.9",
     "decode-uri-component": "0.2.0",
     "utile": "0.2.1",
-    "npm": "3.10.10",
+    "npm": "11.8.0",
     "ansi-regex": "2.0.0",
     "tough-cookie": "2.5.0",
     "debug": "2.6.9",
