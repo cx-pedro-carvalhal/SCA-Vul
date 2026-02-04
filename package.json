@@ -5890,7 +5890,7 @@
     "npmconf": "0.0.24",
     "semver": "5.7.1",
     "minimist": "0.0.8",
-    "mongoose": "4.2.4",
+    "mongoose": "6.13.6",
     "mocha": "2.5.3",
     "async": "1.5.2",
     "jsonpointer": "4.0.1",
