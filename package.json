@@ -5370,7 +5370,7 @@
     "js-yaml": "3.6.1",
     "tunnel-agent": "0.4.3",
     "json-schema": "0.2.3",
-    "semver": "5.7.1",
+    "semver": "5.7.2",
     "minimist": "0.0.8",
     "lodash": "4.17.15",
     "inflight": "1.0.6",
